@@ -1,9 +1,9 @@
-# Watch report 2026-12-24
+# Watch report 2026-12-25
 
 - feeds ok: 11/11
 - pages ok: 10/10
 - feed items kept: 40
-- pages changed: 7
+- pages changed: 5
 - aiaaic pointers: 15
 - model: `anthropic/claude-opus-5`
 - applied: 0
