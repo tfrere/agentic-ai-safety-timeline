@@ -1,29 +1,29 @@
 {
-  "last_run": "2026-12-30T06:24:00+00:00",
+  "last_run": "2026-12-31T06:24:33+00:00",
   "feed_hashes": {
     "hf-blog": "709423aabb8182fe9f3c9d6ce8614787f8687382f97c60d0014605b4a8edc9cf",
     "metr": "6bfd9de6b8ec8bf07d12f529afd56a5228fc220d634b15030c48dcdb4e13c716",
-    "openai-news": "c9db0f8108272567c6cc29a9d4fbae6c542db217372440fdd4621c0557db78b2",
+    "openai-news": "efedd5d55488dd11de28460ad6c32fc0b9662163633acf5d5a3eb8a185a7968a",
     "deepmind": "426bb85f6c1f4925afedb42f69901258e01b23cd98694baafbb5ca3e5b20eef6",
-    "redwood": "6cd580682c8c81f44ea6b3283cd8fc637930c25feed673e98331be55af6737ab",
-    "frontier-security": "ba898ef1433f378c1b9c1709320ddc3d8b384b888c098627f03a8d4dba997300",
-    "transformer-news": "b4c801f54cb60006d13b493c6f83e8de54a12b9832e0f96d81ab9b245ed6d506",
-    "simonw": "9ca3f2695b85c4a934164787d8fc3812790b12617381f4e4e72cbd77681105c5",
-    "arxiv-cr": "10e3b8a1ad7026143999a511f3f378fcfbd87dba33862ae877c0fd92ea2fef17",
-    "arxiv-ai": "eb42662404572873b051aaf0c428cb3074aadf55c1b3103a8729a41651b43acf",
+    "redwood": "782c5fc60d84be36d5a218953f147639eab32c73dbe30b82d28745449b0de27b",
+    "frontier-security": "bfc06a5256908bf2fe5e197d237897f8814d4504dc25f09055042fe4b0a6bac1",
+    "transformer-news": "a4e4a2cb1246d9926bb12f5ad2af73c6b771ffbf5f997bad02193afe3f4b7cc2",
+    "simonw": "f6fc947bcdf1b8a65067abad5002a6523bcb880aeb6dc95631147c26049dc477",
+    "arxiv-cr": "8c7b0d34b14f9a6a8f5b7229c2708b0ad41246379907df9eaf7542bc3ac4763a",
+    "arxiv-ai": "6e9658fd576a79937f19c20cb9c5acbad3f57f46cc8fcf7ffd0edb7c6cb37323",
     "alignment-forum": "a904eea3c31ade1690d6ca6e8e48f07f3d54bc795bed721e7ed04c0a86366f82"
   },
   "page_hashes": {
-    "openai-alignment": "579a40810cf61cb74c677ff06c86aca79a402f2dbf458935b27c92b52ecad1d1",
-    "anthropic-research": "d79394f6f69f93a98c56ca67c0e2dd4f08a7d2fb292b61c1e61581cc39eff78e",
-    "anthropic-news": "853952e78ec414fc32884c256bff351ec34ed621bd82c55d9848a351293ce1ec",
+    "openai-alignment": "f2a32a1ef4f614ad8831a6e5b05b0d44772e1b80782164f2785a7371822b14b6",
+    "anthropic-research": "0132c8cb5dd290711153940a7db33dd311389047fff8cfe396d2e8c8f5a70213",
+    "anthropic-news": "f6d97ef564eaa46d133acf77b055ffffc0498de533334e4ac58f6f64a0226cda",
     "deepmind-frontier-safety": "60cc114322ba03e7228a9d9397af521ae9c4cab9f7506f510e76b64d250d84d0",
-    "meta-blog": "727324c446fd92746dbd95979ce6b5bd95083344482297b714762126d3a4ff8a",
+    "meta-blog": "8a98d13d8fa2821b6193e25a328539e76c003510711a654937bc561fece86f8a",
     "aisi-blog": "33b4f3ff798d7c82eae4dc20a986d478ab93335770fd614d74fba72c5d2c0a1b",
     "apollo-science": "a4efdd8df0036c8b8e88546b4f6990a246ef6ff5f2ca9e625789b269a59e3e6a",
-    "caisi": "32989bcb268d4dd6843f49a1a04248516f162f10b3bc2a3565dfaa70e99bcb61",
-    "redwood-home": "ab837d0499e73218a12ef0fada1dfc789141638bc8dad18957879815d2a1fd86",
-    "aiaaic": "6ea756d6b326c646bb709a378272cad12e4dfffd64a1373d6d9424207c7520db"
+    "caisi": "f0b9ab3207633faac20c314e5c7a4ef739247a5935890ff48aa89cd6884ad44d",
+    "redwood-home": "bd3296ec06c9af31dd9444c8403f34029e79ca6193cd0089f67f8ea3ab6cff31",
+    "aiaaic": "015d84213ba9646dcb18d0ff0cb138fd3d9e0aaba3f40c62dd3e2071acdfba16"
   },
   "proposed": [
     {
